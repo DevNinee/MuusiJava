@@ -9,7 +9,7 @@ Com o uso de Boas práticas aplicadas.
 - Extensibilidade:
    - fácil adicionar novas funcionalidades (ex.: pausar, avançar, salvar playlists).
 
-Iremos começar com um esqueleto inicial.
+Iremos começar com um esqueleto inicial vai ser inspirado em ipods antigos.
 
  
  ## Features Futuras para evoluir:
